@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import type { AppPage, StageThemeId } from './data/businessData';
 import { Navbar } from './components/sections/Navbar';
 import { HeroSection } from './components/sections/HeroSection';
+import { HomeServicesSection } from './components/sections/HomeServicesSection';
 import { ScrollStorySection } from './components/sections/ScrollStorySection';
 import { InteractiveStageSection } from './components/sections/InteractiveStageSection';
 import { BookingEnquirySection } from './components/sections/BookingEnquirySection';
@@ -86,6 +87,11 @@ export function App() {
         {currentPage === 'home' && (
           <>
             <HeroSection onNavigate={navigate} />
+            <HomeServicesSection
+              selectedServices={selectedServices}
+              onToggleService={handleToggleService}
+              onNavigate={navigate}
+            />
             <ScrollStorySection
               onSelectContractMode={setContractMode}
               onNavigate={navigate}

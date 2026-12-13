@@ -116,8 +116,8 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
       </motion.div>
 
       <a
-        href="#celebration-story"
-        aria-label="Scroll to explore celebration stages"
+        href="#home-services"
+        aria-label="Scroll to explore mandapam and services"
         className="relative z-20 mx-auto mb-5 hidden sm:inline-flex flex-col items-center gap-1 text-xs text-[#F2DFB2]/80 hover:text-[#FAF6EE] transition-colors"
       >
         <span>Scroll to enter the celebration</span>
