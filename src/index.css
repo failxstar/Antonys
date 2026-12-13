@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-burgundy-950: #24050d;
+  --color-burgundy-900: #3b0916;
+  --color-burgundy-800: #5c1124;
+  --color-burgundy-700: #7a1931;
+  --color-burgundy-100: #f4e4e8;
+
+  --color-gold-600: #a67c37;
+  --color-gold-500: #c89b4b;
+  --color-gold-400: #d9b36c;
+  --color-gold-200: #f2dfb2;
+
+  --color-ivory-50: #faf6ee;
+  --color-ivory-100: #f3ebdc;
+  --color-ivory-200: #e7dbc6;
+
+  --color-ink-900: #241418;
+  --color-ink-700: #4c3339;
+  --color-ink-500: #755b61;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #faf6ee;
+    color: #241418;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #d9b36c;
+    outline-offset: 2px;
+  }
+}
+
+.silk-grain {
+  background-image: radial-gradient(rgba(217, 179, 108, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.gold-hairline {
+  border-color: rgba(217, 179, 108, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
