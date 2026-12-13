@@ -183,10 +183,10 @@ export function ServicesPage({
                   </div>
 
                   <h3 className="mt-3 font-display text-2xl font-semibold text-[#3B0916] leading-snug">
-                    {service.tamilName}
+                    {service.englishName}
                   </h3>
                   <p className="text-sm font-semibold text-[#7A1931]">
-                    {service.englishName}
+                    {service.tamilName}
                   </p>
                   <p className="mt-2.5 text-sm text-[#4C3339] leading-relaxed">
                     {service.description}
@@ -332,7 +332,7 @@ export function ServicesPage({
               onClick={() => onNavigate('stage-preview')}
               className="px-5 py-3 rounded-full border border-[#D9B36C]/50 text-[#F2DFB2] text-sm font-semibold hover:bg-[#5C1124] transition-colors"
             >
-              Preview 3D Stage Themes
+              Stage Themes
             </button>
             <button
               type="button"

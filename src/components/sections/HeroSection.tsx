@@ -94,7 +94,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
               onClick={() => onNavigate('stage-preview')}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#3B0916]/80 text-[#FAF6EE] border border-[#D9B36C]/55 hover:bg-[#5C1124] transition-colors text-sm sm:text-base font-medium backdrop-blur-sm"
             >
-              <span>Preview 3D Stage Themes</span>
+              <span>Stage Themes</span>
             </button>
 
             <button

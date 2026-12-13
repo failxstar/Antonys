@@ -215,10 +215,10 @@ export function BookingEnquirySection({
                       </span>
                       <span className="text-sm font-medium leading-snug">
                         <span className="block text-[#3B0916] font-semibold">
-                          {service.tamilLabel}
+                          {service.label}
                         </span>
                         <span className="block text-xs text-[#755B61]">
-                          {service.label}
+                          {service.tamilLabel}
                         </span>
                       </span>
                     </button>
